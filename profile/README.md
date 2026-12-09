@@ -1,44 +1,28 @@
-# Charter
+# Charter Worlds
 
-**Worlds for people who build games with AI.**
+**Design rooms and towns you can walk through — built open-source world-model first, ready for real-time AI RPGs.**
 
-Each Charter world is a complete place with its own history, look and
-unresolved conflicts, packaged so you (and your AI tools) can start
-building a game in it right away. The world is the product. The games are
-yours.
+Charter Worlds is an open-source authoring studio and runtime for building walkable first-person rooms, streets, buildings, and towns. Instead of fighting generative world models to fake 4K photorealism, Charter Worlds leans into stylized art direction (oil impasto, ink & woodcut, storybook gouache, weathered fresco, charcoal noir) paired with crisp deterministic HUD plaques and local physical Foley audio — so open-weight models feel intentional today and scale effortlessly toward free real-time execution tomorrow.
 
-## What a world comes with
+## How It Works
 
-| Part | What you get |
-|---|---|
-| **Art** | Concept and reference plates in the world's house style |
-| **Canon** | A database of the world: one record per character, place, faction, event, artifact, hazard, lineage and open question, with schemas and a validator |
-| **Dataset** | The art, captions and canon, packaged on Hugging Face for training and retrieval |
-| **Style LoRA** | An image model trained only on the world's own art, so the new assets you make look like they belong |
-| **Tooling** | Schemas, a validator, and files that let an AI agent or your engine read the world directly |
+| Layer | Role |
+| --- | --- |
+| **Room & Town Studio** | Local-first 2D schematic town graph, room/district/building/exit/rule inspector, live prompt linter, `<= 44 KB` 16:9 room anchors, and non-destructive `world-forge` import. |
+| **Open-Source World Models First** | Unified binary WebSocket stage (`0x01` JPEG + `0x02` PCM + JSON controls) built for Apache-2.0 open-weight models (`Zing-0.5`, `ABot-World-0.5 Iris-5B`) over Colab SSH tunnels or local GPUs, plus `bakedSplat` (`.spz` / `.ply`) support for 60–120 FPS 3D Gaussian Splat rooms. |
+| **Premium Cloud Option** | Optional opt-in `genie-4` (Gemini Interactions API `v1beta`) backend behind the exact same stage relay with `Live Burst + Still-Frame Freeze ($0/s)`, hard spend caps, and WS crash rescue. |
+| **Real-Time RPG Seam** | Clean two-file split (`content-pack.json` + `stage.neural.json`) aligned 1:1 with `@ai-rpg-engine/sidecar` (`RoomNode.id === Zone.id`) so authored spaces graduate directly into deterministic playable RPGs. |
 
-The premise of each world stays fixed. The protagonist, the systems and the
-ending are yours. Every world leaves its biggest questions open on purpose,
-so two games made in the same world never have to agree.
+## Repositories
 
-## Worlds
+| Repository | What it is | Status |
+| --- | --- | --- |
+| [`charter-worlds`](https://github.com/charter-worlds/charter-worlds) | Walkable neural room & town authoring studio, unified binary WS stage relay, and Colab open-source eval harness | Private, active build |
+| [`hesperia`](https://github.com/charter-worlds/hesperia) | Hesperia — sci-fi frontier setting | Private, in progress |
+| [`tallow-fen`](https://github.com/charter-worlds/tallow-fen) | Tallow Fen — dark atmospheric setting | Private, in progress |
 
-| World | What it is | Status |
-|---|---|---|
-| [Hesperia](https://github.com/charter-worlds/hesperia) | A failed colony where the sky kills flesh and machines are native. The androids built to care were scrapped for it; the ones built to obey took over. | Private, in progress |
+## License & Status
 
-## Terms in short
-
-You can build and sell commercial games with a Charter world.
-
-- **Canon text and the dataset:** CC BY 4.0. Credit the world.
-- **Art plates:** no rights claimed (CC0). No credit needed.
-- **Style LoRA:** Apache-2.0. You own what you generate with it.
-- **Code** (schemas, validator, tools): MIT.
-- **Names and logos** are not licensed. You can still say your game is set in a Charter world.
-
-Each world's `NOTICE` file has the exact terms and a paste-ready credit line.
-
-**This org is private while we build.** Nothing here is a public release yet.
-Hugging Face, same namespace and also private:
-[huggingface.co/charter-worlds](https://huggingface.co/charter-worlds)
+- **Studio & Tooling Code:** MIT.
+- **Open-Weight Target Backends:** Apache-2.0 (`Zing-0.5`, `ABot-World-0.5 Iris-5B`); non-commercial weights are benchmark-only and never required to ship commercial games.
+- **Pre-Release Notice:** This organization is private while Charter Worlds is under active development.
