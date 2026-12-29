@@ -14,8 +14,11 @@ const DEFAULT_REPO_META_URL =
 const STALE_PATTERNS = [
   { label: 'stale Pre-Release Notice', pattern: /pre-release notice/i },
   { label: 'stale "Private, active build" status', pattern: /private,\s*active build/i },
-  { label: 'stale private organization notice', pattern: /this organization is private/i },
+  { label: 'stale private organization notice', pattern: /organization is private/i },
   { label: 'stale active-development privacy notice', pattern: /private while charter worlds is under active development/i },
+  { label: 'stale "Charter Worlds v0.8.0" version claim', pattern: /charter worlds v0\.8\.0/i },
+  { label: 'stale neural WS relay architecture description', pattern: /unified binary ws stage relay/i },
+  { label: 'bouncing users.noreply.github.com contact', pattern: /users\.noreply\.github\.com/i },
 ];
 
 const REQUIRED_LINKS = [

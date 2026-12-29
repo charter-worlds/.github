@@ -36,4 +36,5 @@ For teams running live neural world-model experiments alongside baked 3DGS rooms
 
 - **Studio, Player & Tooling Code:** MIT (`Copyright (c) 2026 MCP Tool Shop`).
 - **Baking Pipeline & Showcase Assets:** Commercial-safe Apache-2.0 / MIT toolchain with `--commercial-only` SPDX license gates across bundles, Web Players, sprites, voices, and engine exports.
+- **Security & Attestations:** [OpenSSF Best Practices `#17933`](https://www.bestpractices.dev/projects/17933), OSPS Baseline L1/L2, reproducible builds, Node 24 OIDC Trusted Publishing & Sigstore provenance, CycloneDX SBOM, and [GitHub Private Vulnerability Reporting](https://github.com/charter-worlds/charter-worlds/security/advisories/new).
 - **Release Status:** `charter-worlds` `v1.0.0` is publicly available on GitHub and npm.
